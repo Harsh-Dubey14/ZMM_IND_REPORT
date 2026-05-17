@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Indent Report"
+  },
+  "ui5AppDetails": {
+    "appId": "zmmindrep"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_E3E5340AD6DD1EF63F87EC18CFB77C2892F327A8_TM",
+    "semanticObject": "zmm_ind",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_E3E5340AD6DD1EF63F87EC18CFB77C2892F327A8_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Indent Report"
+      }
+    }
+  ]
+}
